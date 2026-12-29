@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>calculator</h1>
+    <pre>
+    enter first number
+    <input type="text" id="fnum">
+    enter second number
+    <input type="text" id="snum">
+    
+    <button onclick="add()">Add</button>
+    <p id="result1"></p>
+    
+    
+    enter first number
+    <input type="text" id="fnum">
+    enter second number
+    <input type="text" id="snum">
+    
+    <button onclick="substract()">substract</button>
+    <p id="result2"></p>
+    
+   
+    enter first number
+    <input type="text" id="fnum">
+    enter second number
+    <input type="text" id="snum">
+    
+    <button onclick="multiply()">multiply</button>
+    <p id="result3"></p>
+   
+    
+    enter first number
+    <input type="text" id="fnum">
+    enter second number
+    <input type="text" id="snum">
+    
+    <button onclick="division()">division</button>
+    <p id="result4"></p>
+    </pre>
+    <script>
+        function add(){
+
+
+        
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+        let c=Number(a)+Number(b);
+        document.getElementById("result1").innerHTML="Addition of two numbers is :"+c
+        }
+        function substract(){
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+         let c=Number(a)-Number(b);
+         document.getElementById("result2").innerHTML="subtraction of two numbers is :"+c
+    }
+    function multiply(){
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+         let c=Number(a)*Number(b);
+         document.getElementById("result3").innerHTML="multiplication of two numbers is :"+c
+}
+    function division(){
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+         let c=Number(a)/Number(b);
+         document.getElementById("result4").innerHTML="division of two numbers is :"+c
+}
+    
+    </script>
+</body>
+</html>
